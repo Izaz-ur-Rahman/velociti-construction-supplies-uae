@@ -1,0 +1,1661 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- meta tag -->
+    <meta charset="utf-8">
+    <meta name="description" content="">
+    <!-- responsive tag -->
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- favicon -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="apple-touch-icon" href="apple-touch-icon.html">
+    <link rel="shortcut icon" type="image/x-icon" href="~/assets//images/Untitled%20design.png">
+    <!-- Bootstrap v4.4.1 css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/bootstrap.min.css">
+    <!-- font-awesome css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/font-awesome.min.css">
+    <!-- flaticon css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//fonts/flaticon.css">
+    <!-- animate css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/animate.css">
+    <!-- owl.carousel css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/owl.carousel.css">
+    <!-- off canvas css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/off-canvas.css">
+    <!-- magnific popup css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/magnific-popup.css">
+    <!-- Main Menu css -->
+    <link rel="stylesheet" href="~/assets//css/rsmenu-main.css">
+
+
+
+    <link rel="stylesheet" type="text/css" href="~/assets//css/rs-spacing.css">
+    <!-- style css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/style.css"> <!-- This stylesheet dynamically changed from style.less -->
+    <!-- responsive css -->
+    <link rel="stylesheet" type="text/css" href="~/assets//css/responsive.css">
+
+    <!-- icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <!--  -->
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+    <link rel="stylesheet" href="~/assets//css/style-slder.css">
+
+    <!-- Optional: Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- card slide -->
+
+    <link rel="stylesheet" href="~/assets//css/style-ca">
+    <!-- Linking Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>@ViewData["Title"]</title>
+    @RenderSection("MetaTags", required: false)
+
+
+    <style>
+          /* Hero Section Styling */
+            .hero-slider {
+              position: relative;
+              height: 100vh;
+              overflow: hidden;
+              color: #fff;
+            }
+
+            .hero-slider .carousel-item {
+              height: 100vh;
+              background-size: cover;
+              background-position: center;
+              position: relative;
+            }
+
+            /* Overlay */
+            .hero-slider .carousel-item::before {
+              content: "";
+              position: absolute;
+              inset: 0;
+              background: rgba(0, 0, 0, 0.55);
+              z-index: 1;
+            }
+
+            /* Content (centered text) */
+            .hero-content {
+              position: absolute;
+              top: 50%;
+              left: 50%;
+              transform: translate(-50%, -50%);
+              text-align: center;
+              z-index: 2;
+              max-width: 700px;
+              width: 90%;
+            }
+
+            .hero-content h1 {
+              font-size: 3rem;
+              font-weight: 700;
+              margin-bottom: 1rem;
+            }
+
+            .hero-content p {
+              font-size: 1.25rem;
+              margin-bottom: 1.5rem;
+            }
+
+            .hero-content .btn-primary {
+              border-radius: 50px;
+              padding: 0.75rem 1.75rem;
+              font-size: 1.1rem;
+              transition: all 0.3s ease;
+            }
+
+            .hero-content .btn-primary:hover {
+              background-color: #0b5ed7;
+              box-shadow: 0 0 12px rgba(13, 110, 253, 0.4);
+            }
+
+            @@media (max-width: 768px) {
+              .hero-content h1 {
+                font-size: 2rem;
+              }
+              .hero-content p {
+                font-size: 1rem;
+              }
+            }
+
+
+            /* card */
+
+                /* Hover effect on card body */
+            .card-body {
+             transition: all 0.4s
+        ease;
+            position: absolute;
+            top: 40%;
+            width: 80%;
+            background-color: #fff;
+            /* border: 1px solid lightgray; */
+            clip-path: polygon(0 0, 100% 0, 100% 75%, 80% 100%, 0 100%);
+            left: 4%;
+            /* box-shadow: 5px 5px 5px 5px #000000; */
+            background-color: #f4f4f4;
+            }
+            .contact-card-body{
+            transition: all 0.4s ease;
+            position: relative;
+            top: -15px;
+            width: 90%;
+            background-color: #fff;
+            clip-path: polygon(0 0, 100% 0, 100% 75%, 80% 100%, 0 100%);
+            left: 4%;
+            background-image: url(~/assets//images/home/Address-BG.png);
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 180px;
+            padding: 15px;
+            }
+
+            .card-body:hover {
+         background-color: #0a457c;
+              color: #fff ;
+            }
+
+            .card-body:hover .card-title,
+            .card-body:hover .card-text {
+              color: #fff;
+            }
+
+            .card-body:hover .btn {
+              background-color: #fff;
+              color: #0a457c !important;
+              border-color: #fff;
+            }
+
+            /* Smooth animation for button too */
+            .btn {
+              transition: all 0.3s ease;
+            }
+            .card-h{
+                height: 400px;
+            }
+
+            /* Responsive tweak */
+            @@media (max-width: 767px) {
+              .card {
+                margin-bottom: 20px;
+              }
+            }
+          .bg-red {
+            background-color: #e61a39 !important;
+            color: white !important;
+        }
+        /* card end */
+
+            /* chose us */
+
+             :root{
+              --panel-bg: #203737; /* left dark */
+              --accent: #c9a12f;   /* gold for 3 */
+              --muted: #8ea6a6;    /* accent 2 */
+              --card-gap: 26px;
+              --white: #ffffff;
+            }
+
+            .why-wrap{
+              max-width: 1150px;
+              margin: 0 auto;
+              background: #fff;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 12px 40px rgba(10,20,25,0.08);
+              display: grid;
+              grid-template-columns: 420px 1fr;
+              min-height: 360px;
+            }
+
+            /* LEFT PANEL */
+            .left-panel{
+              background-image: url(~/assets//images/home/Why-choose-us.webp);
+              background-repeat: no-repeat;
+              background-position: center;
+              background-size: 100% 100%;
+              padding: 42px 34px;
+              color: var(--white);
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              gap: 24px;
+            }
+            .left-panel h2{
+              font-size: 38px;
+              line-height: 1.02;
+              margin: 0;
+              font-weight: 700;
+              letter-spacing: -0.6px;
+            }
+            .left-panel p.lead {
+              margin: 0;
+              color: rgba(255,255,255,0.88);
+              opacity: .9;
+              font-size: 14px;
+            }
+
+            /* RIGHT PANEL - list */
+            .right-panel{
+              padding: 10px;
+              position: relative;
+            }
+
+            /* vertical connector & circles list */
+            .list-wrap{
+              position: relative;
+
+            }
+
+            /* vertical spine line */
+            /* .list-wrap::before{
+              content: "";
+              position: absolute;
+              left: 56px;
+              top: 24px;
+              bottom: 24px;
+              width: 4px;
+              background: #f0f2f3;
+              border-radius: 4px;
+            } */
+
+            .list-item{
+              display: flex;
+              gap: 18px;
+              align-items: flex-start;
+              padding: 18px 18px;
+              position: relative;
+              margin-bottom: 18px;
+              transform: translateX(30px);
+              opacity: 0;
+            }
+
+            /* circle - number badge */
+            .circle {
+              position: absolute;
+              left: -40px;
+              top: 8px;
+              width: 84px;
+              height: 84px;
+              border-radius: 50%;
+              background: #203737; /* outer */
+              display: grid;
+              place-items: center;
+              box-shadow: 0 8px 20px rgba(9,20,22,0.12);
+              border: 6px solid #fff;
+              z-index: 10;
+            }
+            .circle.small{
+              width: 68px; height:68px;
+            }
+
+            .circle .num {
+              font-weight: 700;
+              font-size: 20px;
+              color: #fff;
+              display:block;
+            }
+
+            /* inner ring color per item */
+            .c-1 { background: #0a457c; } /* dark teal */
+            .c-2 { background: #29659c; }
+            .c-3 { background: #3b82c3; color: #072323; }
+            .c-4 { background: #4989c6; }
+
+            /* content on right of circle */
+            .item-body{
+              margin-left: 44px;
+            }
+            .percent{
+              font-weight:700;
+              font-size: 18px;
+              margin:0;
+              color:#0b1b1b;
+            }
+            .desc{
+              margin:6px 0 0;
+              font-size: 13px;
+              color:#6b7474;
+              line-height:1.45;
+            }
+
+            /* top-right small dots (nav look) */
+            .nav-dots{
+              position: absolute;
+              right: 18px;
+              top: 22px;
+              display:flex;
+              gap:8px;
+            }
+            .nav-dots .dot {
+              width:10px; height:10px; border-radius:50%; background:#111; opacity:.16;
+            }
+            .nav-dots .dot.active { opacity:1; background:#111; transform: scale(1.05); }
+
+            /* bottom-right circular action button */
+            .action-btn {
+              position: absolute;
+              right: 22px;
+              bottom: 22px;
+              width:64px; height:64px; border-radius:50%;
+              background: #f8fbfb;
+              display:grid; place-items:center;
+              box-shadow: 0 8px 24px rgba(14,19,19,0.06);
+              border:1px solid rgba(12,15,15,0.03);
+            }
+
+            .action-btn i { font-size:20px; color:#111; }
+
+            /* animations: pop in and slide */
+            .list-item.animate {
+              transform: translateX(0);
+              opacity: 1;
+              transition: transform .6s cubic-bezier(.2,.9,.2,1), opacity .6s ease;
+            }
+
+            /* circle pop */
+            .circle.pop {
+              transform: scale(1.0);
+              transition: transform .5s cubic-bezier(.2,.9,.2,1);
+            }
+            .circle { transform: scale(.86); transition: transform .5s cubic-bezier(.2,.9,.2,1); }
+
+            /* percent count highlight on hover */
+            .list-item:hover .percent { color: #e61a39; }
+            .list-item:hover .circle { transform: scale(1.06); box-shadow: 0 16px 34px rgba(9,20,22,0.14); }
+
+            /* responsive */
+            @@media (max-width: 900px){
+              .why-wrap{ grid-template-columns: 1fr; }
+              .left-panel{ padding: 30px; }
+              .right-panel{ padding: 20px; }
+              .list-wrap{ padding-left: 18px; }
+              .list-wrap::before{ left: 24px; }
+              .circle { left: -8px; width:64px; height:64px; border-width:5px; }
+              .item-body{ margin-left: 60px; }
+              .left-panel h2{ font-size: 28px; }
+            }
+
+            @@media (max-width: 480px){
+              body{ padding:18px 12px; }
+              .left-panel h2{ font-size: 22px; }
+              .circle { width:56px; height:56px; left:-4px; }
+              .item-body{ margin-left: 54px; }
+            }
+
+            /* chose us */
+
+            /* faqs */
+
+            .faq-section {
+              padding: 80px 0;
+              background: #fff;
+            }
+
+            .faq-title {
+              font-weight: 700;
+              font-size: 2rem;
+              margin-bottom: 30px;
+            }
+
+            .accordion-item {
+              border: none;
+              border-radius: 12px;
+              margin-bottom: 10px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+              transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+
+            .accordion-item:hover {
+              transform: translateY(-3px);
+              box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+            }
+
+            .accordion-button {
+              border-radius: 12px !important;
+              background-color: #fff;
+              font-weight: 500;
+              transition: all 0.3s ease;
+            }
+
+            .accordion-button:not(.collapsed) {
+           background-color: #0a457c;
+              color: #fff;
+              box-shadow: none;
+            }
+
+            .accordion-body {
+              background-color: #fff;
+              color: #555;
+            }
+
+            .contact-card {
+              border-radius: 15px;
+              box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+              padding: 30px;
+              background-color: #fff;
+              text-align: center;
+              transition: transform 0.4s ease, box-shadow 0.4s ease;
+              height: 434px;
+            }
+
+            .contact-card:hover {
+              transform: translateY(-5px);
+              box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            }
+
+            .contact-card h5 {
+              font-weight: 600;
+              margin-bottom: 15px;
+            }
+
+            .contact-card p {
+              color: #666;
+              margin-bottom: 20px;
+            }
+
+            .contact-btn {
+            background-color: #2cbf1e;
+              color: #fff;
+              border: none;
+              border-radius: 8px;
+              padding: 10px 25px;
+              transition: background 0.3s ease;
+            }
+
+            .contact-btn:hover {
+        background-color: #083965;
+            }
+
+            /* Simple fade-in animation */
+            .fade-in {
+              opacity: 0;
+              transform: translateY(20px);
+              animation: fadeInUp 0.8s forwards;
+            }
+
+            @@keyframes fadeInUp {
+              to {
+                opacity: 1;
+                transform: translateY(0);
+              }
+            }
+
+            @@media (max-width: 768px) {
+              .faq-title {
+                text-align: center;
+              }
+              .contact-card {
+                margin-top: 30px;
+              }
+            }
+
+            /* faqs */
+
+
+            /* work */
+
+                :root{
+              --accent: #24c39a;
+              --muted: #e9f7f4;
+              --card-bg: #ffffff;
+              --text: #123;
+            }
+
+
+
+            .how-wrap{
+             max-width: 100%;
+            margin: 0 auto;
+            position: relative;
+            padding: 48px 28px;
+            background: #d3d3d357;
+            border-radius: 12px;
+            /* box-shadow: 0 12px 40px rgba(16, 30, 40, 0.06); */
+            overflow: hidden;
+            }
+
+            /* moving background blobs */
+            .bg-blob{
+              position: absolute;
+              border-radius: 50%;
+              filter: blur(24px);
+              opacity: .18;
+              z-index: 0;
+              animation: blobMove 8s ease-in-out infinite;
+            }
+            .bg-blob.b1{ width:220px; height:220px; right:-60px; top:-40px; background: #0a457c;animation-duration:10s; }
+            .bg-blob.b2{ width:140px; height:140px; left:-40px; bottom:-30px; background: #0a457c; animation-duration:12s; }
+            .bg-blob.b3{ width:120px; height:120px; left:20%; top:-60px; background: #0a457c;animation-duration:9s; opacity:.12; }
+
+            @@keyframes blobMove{
+              0%{ transform: translateY(0) scale(1) rotate(0deg); }
+              50%{ transform: translateY(-18px) scale(1.05) rotate(6deg); }
+              100%{ transform: translateY(0) scale(1) rotate(0deg); }
+            }
+
+            .how-title{ text-align:center; margin-bottom:26px; z-index:2; position:relative; }
+            .how-title h3{ font-weight:700; letter-spacing:-0.4px; margin:0; font-size:1.6rem; }
+            .how-title p{ margin:6px 0 0; color:#556; font-size:.95rem; }
+
+            /* steps row */
+            .steps-row{
+              display:flex;
+              align-items:center;
+              justify-content:space-between;
+              gap:12px;
+              z-index:2;
+              position:relative;
+              padding: 20px 8px;
+            }
+
+            .step{
+              flex:1 1 0;
+              min-width: 140px;
+              display:flex;
+              align-items:center;
+              gap:14px;
+              background: transparent;
+              border-radius: 10px;
+              padding: 12px 8px;
+              position: relative;
+            }
+
+            .step .icon {
+              width:72px;
+              height:72px;
+              border-radius: 50%;
+              background: linear-gradient(180deg, #fff, #f7fbf9);
+              display:flex;
+              place-items:center;
+              box-shadow: 0 6px 18px rgba(12,20,20,0.06);
+              border: 6px solid rgba(255,255,255,1);
+              z-index:3;
+              transition: transform .35s ease;
+              position: relative;
+              justify-content: center;
+              align-items: center;
+            }
+
+            .step .icon i { font-size:24px; color: #0a457c; }
+
+            .step .meta {
+              display:flex;
+              flex-direction:column;
+              gap:4px;
+              min-width: 0;
+            }
+            .step .meta .label { font-weight:700; font-size:0.95rem; color: #0b2230; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+            .step .meta .sub { font-size:.88rem; color:#6d7b7a; }
+
+            /* subtle pop & float */
+            .step { animation: stepFloat 6s ease-in-out infinite; }
+            .step:hover .icon { transform: translateY(-6px) scale(1.04); box-shadow: 0 18px 38px rgba(12,20,20,0.09); }
+            @@keyframes stepFloat{
+              0%,100%{ transform: translateY(0); }
+              50%{ transform: translateY(-6px); }
+            }
+
+            /* arrows container */
+            .arrow-svg { position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; z-index:-1; }
+
+            /* arrow path style */
+            .arrow-path {
+              fill:none;
+        stroke: #d6223d9c;
+              stroke-width:2.6;
+              stroke-linecap:round;
+              stroke-linejoin:round;
+              opacity:0.9;
+            }
+
+            /* moving small dot along arrow */
+            .dot {
+              fill: #0a457c;
+              filter: drop-shadow(0 0 6px rgba(36,195,154,0.6));
+            }
+
+            /* on small screens stack vertically */
+            @@media (max-width: 900px){
+              .steps-row{ flex-direction:column; align-items:center; gap:18px; padding: 8px; }
+              .step{ width:100%; justify-content:center; }
+              .arrow-svg{ display:none; } /* hide arrows on mobile for cleanliness */
+              .step .icon { width:64px; height:64px; }
+            }
+
+            /* tiny responsive tweak: keep icons centered and small spacing */
+            @@media (max-width:480px){
+              .how-title h3{ font-size:1.25rem; }
+              .step .icon { width:56px; height:56px; }
+              .step .meta .label{ font-size:.9rem; }
+            }
+
+            /* utility: center small SVG markers in path using stroke-dash animation (not required but nice) */
+            .arrow-path.stroke-anim { stroke-dasharray: 6 6; animation: dash 3.5s linear infinite; opacity:.9; }
+            @@keyframes dash { to { stroke-dashoffset: -60; } }
+
+            /* work */
+              /* sale start */
+
+             :root{
+              --blue-1: #0b73ff;
+              --blue-2: #1aa1ff;
+              --accent: #061321;
+            }
+
+            /* outer card like banner */
+            .promo-card{
+              position: relative;
+            overflow: hidden;
+            /* border-radius: 18px; */
+            padding: 48px 20px;
+            background-image: url(~/assets//images/home/Discount-BG.webp);
+            background-size: 100% 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #fff;
+            min-height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            }
+
+            /* subtle moving gradient overlay */
+            .promo-card::before{
+              content: "";
+              position: absolute;
+              inset: 0;
+              background: linear-gradient(60deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+              mix-blend-mode: overlay;
+              animation: shiftBg 8s linear infinite;
+              z-index: 1;
+            }
+
+            @@keyframes shiftBg{
+              0% { transform: translateX(-10%); }
+              50% { transform: translateX(10%); }
+              100% { transform: translateX(-10%); }
+            }
+
+            /* floating translucent shapes */
+            .shape{
+              position: absolute;
+              border-radius: 18px;
+              filter: blur(10px);
+              opacity: 0.18;
+              transform: rotate(10deg);
+              z-index: 0;
+              animation: floaty 6s ease-in-out infinite;
+            }
+            .shape.s1{ width: 260px; height: 140px; right: -40px; top: -20px; background: rgba(255,255,255,0.12); animation-duration: 7s; }
+            .shape.s2{ width: 200px; height: 110px; left: -40px; bottom: -10px; background: rgba(255,255,255,0.08); animation-delay: 1s; }
+            .shape.s3{ width: 120px; height: 220px; right: 10px; bottom: -80px; background: rgba(0,0,0,0.06); transform: rotate(30deg); animation-duration: 9s; opacity: 0.06; }
+
+            @@keyframes floaty{
+              0% { transform: translateY(0) rotate(0deg); }
+              50% { transform: translateY(-10px) rotate(3deg); }
+              100% { transform: translateY(0) rotate(0deg); }
+            }
+
+            /* heading styles */
+            .promo-title{
+              /* font-size: clamp(24px, 4vw, 44px); */
+              font-weight: 700;
+              text-align: center;
+              margin: 0 0 18px 0;
+              z-index: 2;
+              text-shadow: 0 6px 18px rgba(6,19,33,0.12);
+              letter-spacing: 0.2px;
+            }
+
+            /* sub-container to keep button centered */
+            .promo-inner{
+              position: relative;
+              z-index: 2;
+              width: 100%;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+            }
+
+            /* pill button */
+            .btn-pill{
+              display: inline-block;
+              /* background: linear-gradient(180deg, #0d0d0f 0%, #0b0b0b 100%); */
+              background: none;
+              color: #fff;
+              border-radius: 999px;
+              padding: 14px 44px;
+              font-weight: 600;
+              /* box-shadow: 0 12px 30px rgba(2,8,23,0.45), inset 0 -4px 10px rgba(255,255,255,0.02); */
+              border: none;
+              cursor: pointer;
+              position: relative;
+              overflow: hidden;
+              transition: transform .18s ease, box-shadow .18s ease;
+              z-index: 3;
+            }
+
+            .btn-pill:active{ transform: scale(.98); }
+            .btn-pill:hover{ box-shadow: 0 18px 40px rgba(2,8,23,0.5); transform: translateY(-4px); }
+
+            /* small animated pulse behind button */
+            .btn-pill::after{
+              content: "";
+              position: absolute;
+              left: 50%;
+              top: 50%;
+              transform: translate(-50%,-50%) scale(1);
+              width: 120%;
+              height: 120%;
+              border-radius: 999px;
+              background: radial-gradient(circle at center, rgba(10,140,255,0.06), transparent 40%);
+              animation: pulse 2.4s infinite;
+              z-index: 1;
+              pointer-events: none;
+            }
+            @@keyframes pulse{
+              0% { transform: translate(-50%,-50%) scale(.98); opacity: .9; }
+              70% { transform: translate(-50%,-50%) scale(1.08); opacity: 0; }
+              100% { transform: translate(-50%,-50%) scale(.98); opacity: 0; }
+            }
+
+            /* small caption of button text above pulse */
+            .btn-pill span { position: relative; z-index: 2; }
+
+            /* responsive spacing for outer container on small screens */
+            @@media (max-width: 576px){
+              .promo-card{
+                padding: 28px 14px;
+                min-height: 150px;
+              }
+              .promo-title{ font-size: 22px; }
+              .btn-pill{ padding: 12px 30px; font-size: 14px; }
+            }
+
+            /* ripple effect circle (added by JS) */
+            .ripple {
+              position: absolute;
+              border-radius: 50%;
+              transform: scale(0);
+              animation: rippleAnim 600ms linear;
+              background: rgba(255,255,255,0.24);
+              pointer-events: none;
+              z-index: 2;
+            }
+            @@keyframes rippleAnim {
+              to {
+                transform: scale(4);
+                opacity: 0;
+              }
+            }
+
+            /* sale end */
+            /* logos */
+              .logo-slider {
+              overflow: hidden;
+              position: relative;
+              background: #f8f9fa;
+              padding: 20px 0;
+            }
+
+            .logo-slide-track {
+              display: flex;
+              width: calc(250px * 20); /* 20 logos (10 repeat for smooth loop) */
+              animation: scroll 50s linear infinite;
+            }
+
+            .logo-slide {
+              width: 250px;
+              flex-shrink: 0;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              padding: 10px;
+            }
+
+            .logo-slide img {
+              width: 150px;
+              height: auto;
+              object-fit: contain;
+              filter: grayscale(50%);
+              transition: filter 0.3s ease;
+            }
+
+            .logo-slide img:hover {
+              filter: grayscale(0%);
+            }
+
+            @@keyframes scroll {
+              0% { transform: translateX(0); }
+              100% { transform: translateX(calc(-250px * 10)); }
+            }
+        /* logogos */
+
+        .chose-hd{
+          font-weight: 500;
+        }
+        .c-white{
+          color: white !important;
+        }
+
+        .ac-hero {
+            background-image: url(assets/images/AC/AC-Hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .civil-hero {
+            background-image: url(assets/images/CivilPage/Civil-Hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .cleaning-hero {
+            background-image: url(assets/images/Cleaning/Cleaning-Hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .electric-hero {
+            background-image: url(assets/images/Electrical/Electrical-Hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .hardware-hero {
+            background-image: url(assets/images/Hardware/Hardware-Hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .paint-hero {
+            background-image: url(assets/images/Paint/Paint-hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .building-hero {
+            background-image: url(assets/images/Plumbing-Page/Plumbing-Hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .saniory-hero {
+            background-image: url(assets/images/Sanitary/Sanitary-Hero.webp);
+            height: 400px;
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .contact-card-body {
+            transition: all 0.4s ease;
+            position: relative;
+            top: -15px;
+            width: 90%;
+            background-color: #fff;
+            clip-path: polygon(0 0, 100% 0, 100% 75%, 80% 100%, 0 100%);
+            left: 4%;
+            background-image: url(assets/images/home/Address-BG.png);
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 180px;
+            padding: 15px;
+        }
+        /* outer card like banner */
+        .promo-card {
+            position: relative;
+            overflow: hidden;
+            /* border-radius: 18px; */
+            padding: 48px 20px;
+            background-image: url(assets/images/home/Discount-BG.webp);
+            background-size: 100% 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #fff;
+            min-height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+            /* subtle moving gradient overlay */
+            .promo-card::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(60deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+                mix-blend-mode: overlay;
+                animation: shiftBg 8s linear infinite;
+                z-index: 1;
+            }
+
+        @@keyframes shiftBg {
+            0% {
+                transform: translateX(-10%);
+            }
+
+            50% {
+                transform: translateX(10%);
+            }
+
+            100% {
+                transform: translateX(-10%);
+            }
+        }
+
+        /* floating translucent shapes */
+        .shape {
+            position: absolute;
+            border-radius: 18px;
+            filter: blur(10px);
+            opacity: 0.18;
+            transform: rotate(10deg);
+            z-index: 0;
+            animation: floaty 6s ease-in-out infinite;
+        }
+
+            .shape.s1 {
+                width: 260px;
+                height: 140px;
+                right: -40px;
+                top: -20px;
+                background: rgba(255,255,255,0.12);
+                animation-duration: 7s;
+            }
+
+            .shape.s2 {
+                width: 200px;
+                height: 110px;
+                left: -40px;
+                bottom: -10px;
+                background: rgba(255,255,255,0.08);
+                animation-delay: 1s;
+            }
+
+            .shape.s3 {
+                width: 120px;
+                height: 220px;
+                right: 10px;
+                bottom: -80px;
+                background: rgba(0,0,0,0.06);
+                transform: rotate(30deg);
+                animation-duration: 9s;
+                opacity: 0.06;
+            }
+
+        @@keyframes floaty {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-10px) rotate(3deg);
+            }
+
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+        }
+
+        /* heading styles */
+        .promo-title {
+            /* font-size: clamp(24px, 4vw, 44px); */
+            font-weight: 700;
+            text-align: center;
+            margin: 0 0 18px 0;
+            z-index: 2;
+            text-shadow: 0 6px 18px rgba(6,19,33,0.12);
+            letter-spacing: 0.2px;
+        }
+
+        /* sub-container to keep button centered */
+        .promo-inner {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+    </style>
+
+
+</head>
+<body class="defult-home" onload="typeWriter()">
+    <div class="offwrap"></div>
+
+    <!--Preloader start here-->
+    <div id="pre-load">
+        <div id="loader" class="loader">
+            <div class="loader-container">
+                <div class='loader-icon'><img src="~/assets//images/Loading_icon.gif" alt="Bizup Consulting Business"></div>
+            </div>
+        </div>
+    </div>
+    <!--Preloader area end here-->
+    <!-- Main content Start -->
+    <div class="main-content">
+
+
+        <!-- header top -->
+
+        <div class="header-top-section" style="background-color: #0a457c;">
+            <div class="container">
+                <div class="row align-items-center d-flex">
+                    <div class="col-lg-8">
+                        <div class="header-address-info">
+                            <p style="color: white;"> <i class="bi bi-geo-alt"></i> sonapur - near Azhar Al Madeena - Muhaisnah - Muhaisanah 2 - Dubai - United Arab Emirates <span> <i class="bi bi-envelope-open"></i> <a class="txt-dec" href="mailto:hyasir794@gmail.com">hyasir794@gmail.com</a> </span></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="header-top-right text-right">
+                            <div class="hendrio-social-icon">
+                                <ul>
+                                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="phone-number">
+                                <p style="color: white;"> <i class="fas fa-phone-square-alt"></i> <span>Call Us :</span><a class="txt-dec" href="tel:+971554296098">+971 55 429 6098</a> </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- header tio -->
+        <!--Full width header Start-->
+        <div class="full-width-header">
+            <!--Header Start-->
+            <!--<header id="rs-header" class="rs-header style2 header-transparent">-->
+            <header id="rs-header" class="rs-header style2 header-transparent">
+                <!-- Menu Start -->
+                <div class="menu-area menu-sticky" style="background-color: #0a457c;">
+                    <div class="container custom" style="border-top-left-radius: 10px;border-top-right-radius: 10px;background-color: white;">
+                        <div class="row-table pading-row">
+                            <div class="col-cell header-logo">
+                                <div class="logo-area">
+
+                                    <a href="/">
+                                        <img src="~/assets//images/velociti%20logo%20trnsprnt.png" alt="logo">
+                                    </a>
+
+                                </div>
+                            </div>
+                            <div class="col-cell">
+                                <div class="rs-menu-area">
+                                    <div class="main-menu">
+                                        <nav class="rs-menu hidden-md">
+                                            <ul class="nav-men">
+                                                <li class="current-menu-item">
+                                                    <a href="/">Home</a>
+                                                </li>
+
+                                                <!-- <li class="current-menu-item drop-down ">
+                                                    <a href="#">Products</a>
+                                                    <ul>
+                                                        <li>
+                                                                                                                                   <a class="menu-item-has-children" href="about-us">About Us</a>
+                                                                                                                                    <a class="menu-item-has-children" href="about-us">About Us</a>
+
+
+                                                        </li>
+                                                    </ul>
+                                                </li> -->
+
+                                                <li class="nav-item dropdown">
+                                                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        Products
+                                                    </a>
+                                                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                        <li><a class="dropdown-item" href="civil-materials">Civil Materials</a></li>
+                                                        <li><a class="dropdown-item" href="plumbing-materials">Plumbing Materials</a></li>
+
+                                                        <li><a class="dropdown-item" href="electrical-material">Electrical Materials</a></li>
+                                                        <li><a class="dropdown-item" href="sanitory-materials">Sanitary Materials</a></li>
+                                                        <li><a class="dropdown-item" href="ac-materials">AC Materials</a></li>
+                                                        <li><a class="dropdown-item" href="cleaning-materials">Cleaning Materials</a></li>
+                                                        <li><a class="dropdown-item" href="Hardware-tools">Harware Tools</a></li>
+                                                        <li><a class="dropdown-item" href="paint-coat">Paint Materials</a></li>
+
+                                                    </ul>
+                                                </li>
+
+                                                <li class="">
+                                                    <a href="about-us">About Us</a>
+                                                </li>
+
+                                                <li class="">
+                                                    <a href="contact-us">Contact Us</a>
+                                                </li>
+
+
+                                            </ul> <!-- //.nav-menu -->
+                                        </nav>
+                                    </div> <!-- //.main-menu -->
+                                </div>
+                            </div>
+                            <div class="col-cell">
+                                <div class="expand-btn-inner">
+                                    <ul>
+
+                                        <li class="humburger">
+                                            <a id="nav-expander" class="nav-expander bar" href="#">
+                                                <div class="bar">
+                                                    <span class="dot1"></span>
+                                                    <span class="dot2"></span>
+                                                    <span class="dot3"></span>
+                                                    <span class="dot4"></span>
+                                                    <span class="dot5"></span>
+                                                    <span class="dot6"></span>
+                                                    <span class="dot7"></span>
+                                                    <span class="dot8"></span>
+                                                    <span class="dot9"></span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Canvas Mobile Menu start -->
+                <nav class="right_menu_togle mobile-navbar-menu" id="mobile-navbar-menu">
+                    <div class="close-btn">
+                        <a id="nav-close2" class="nav-close">
+                            <div class="line">
+                                <span class="line1"></span>
+                                <span class="line2"></span>
+                            </div>
+                        </a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li>
+                            <a href="/">Home</a>
+                        </li>
+                        <!-- <li class="menu-item-has-children ">
+                            <a href="products.html">Products</a>
+
+                        </li> -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Products
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="civil-materials">Civil Materials</a></li>
+                                <li><a class="dropdown-item" href="plumbing-materials">Building Materials</a></li>
+                                <!-- <li><hr class="dropdown-divider"></li> -->
+                                <li><a class="dropdown-item" href="electrical-material">Electrical Materials</a></li>
+                                <li><a class="dropdown-item" href="sanitory-materials">Sanitary Materials</a></li>
+                                <li><a class="dropdown-item" href="ac-materials">AC Materials</a></li>
+                                <li><a class="dropdown-item" href="cleaning-materials">Cleaning Materials</a></li>
+                                <li><a class="dropdown-item" href="Hardware-tools">Harware Tools</a></li>
+                                <li><a class="dropdown-item" href="paint-coat">Paint Materials</a></li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="about-us">About Us</a>
+                        </li>
+
+                        <!-- <li>
+                            <a href=" ">Services</a>
+                        </li>
+                        <li>
+                            <a href=" ">Blogs</a>
+                        </li> -->
+                        <li>
+                            <a href="contact-us">Contact Us</a>
+                        </li>
+                    </ul> <!-- //.nav-menu -->
+                    <div class="canvas-contact">
+                        <div class="address-area">
+                            <div class="address-list">
+                                <div class="info-icon">
+                                    <i class="flaticon-location"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h4 class="title">Address</h4>
+                                    <em>DAl Quoz 2 Al Bari Complex warehouse No E-41</em>
+                                </div>
+                            </div>
+
+                            <div class="address-list">
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+                <!-- Canvas Menu end -->
+            </header>
+            <!--Header End-->
+        </div>
+    </div>
+    <!--Full width header End-->
+    <div class="">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+
+    <footer id="rs-footer" class="rs-footer style1">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-12 col-sm-12 md-mb-10">
+                        <div class="footer-logo mb-40">
+                            <a href="/"><img src="~/assets//images/logo%20(1).png" alt=""></a>
+                        </div>
+                        <div class="textwidget white-color pb-40">
+                            <p>We help you with a diverse building materials to satisfy your need in a cost-effective manner In a large market of UAE.</p>
+                        </div>
+                        <!-- <ul class="footer-social md-mb-30">
+                            <li>
+                                <a href="#" target="_blank"><span><i class="fa fa-facebook"></i></span></a>
+                            </li>
+                            <li>
+                                <a href="#"><span><i class="fa fa-instagram"></i></span></a>
+                            </li>
+
+                        </ul> -->
+                    </div>
+
+                    <div class="col-lg-3 col-md-12 col-sm-12 md-mb-10">
+                        <h3 class="footer-title">Contact Info</h3>
+                        <ul class="address-widget">
+                            <li>
+                                <i class="flaticon-location for-white-color"></i>
+                                <div class="desc">Dubai, UAE</div>
+                            </li>
+                            <li>
+                                <i class="flaticon-call for-white-color"></i>
+                                <div class="desc">
+                                    <a href="#">04-2355386</a>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="flaticon-email for-white-color"></i>
+                                <div class="desc">
+                                    <a href="#">info@velocitibm.com</a>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="flaticon-clock-1 for-white-color"></i>
+                                <div class="desc">
+                                    Office Hours: 6:30AM - 8PM
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6 col-md-12 col-sm-12">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h3 class="footer-title">Page Info</h3>
+                                <ul class="address-widget">
+                                    <li>
+                                        <!-- <i class="flaticon-location"></i> -->
+                                        <div class="desc"><a href="/">Home</a></div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-call"></i> -->
+                                        <div class="desc">
+                                            <a href="about-us">About us</a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-email"></i> -->
+                                        <div class="desc">
+                                            <a href="#">Products </a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-clock-1"></i> -->
+                                        <div class="desc">
+                                            <a href="contact-us"> Contact us </a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h3 class="footer-title">Page Info</h3>
+                                <ul class="address-widget">
+                                    <li>
+                                        <!-- <i class="flaticon-location"></i> -->
+                                        <div class="desc"><a href="civil-materials">Civil Materials</a></div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-call"></i> -->
+                                        <div class="desc">
+                                            <a href="plumbing-materials">Plumbing Materials</a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-email"></i> -->
+                                        <div class="desc">
+                                            <a href="electrical-material">Electrical Materials </a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-clock-1"></i> -->
+                                        <div class="desc">
+                                            <a href="sanitory-materials">Sanitary Materials </a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h3 class="footer-title">Page Info</h3>
+                                <ul class="address-widget">
+                                    <li>
+                                        <!-- <i class="flaticon-location"></i> -->
+                                        <div class="desc"><a href="ac-materials">AC Materials</a></div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-call"></i> -->
+                                        <div class="desc">
+                                            <a href="cleaning-materials">Cleaning Materials</a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-email"></i> -->
+                                        <div class="desc">
+                                            <a href="Hardware-tools">Hardware Tools </a>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <!-- <i class="flaticon-clock-1"></i> -->
+                                        <div class="desc">
+                                            <a href="paint-coat">Paint Materials </a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row y-middle">
+                        <!-- <div class="col-lg-6 md-mb-10 text-lg-end text-center order-last">
+                            <ul class="copy-right-menu">
+                                <li><a href="">Home</a></li>
+                                <li><a href="">About Us</a></li>
+                                <li><a href="">Contact Us</a></li>
+                            </ul>
+                        </div> -->
+                        <div class="col-lg-12">
+                            <div class="copyright text-lg-center text-center ">
+                                <p>© 2022 All Rights Reserved.Velocity Building-Materials <a class="copyright-a" target="_blank" href="#"></a></p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- Footer End -->
+    <!-- start scrollUp  -->
+    <div id="scrollUp" class="orange-color">
+        <i class="fa fa-angle-up"></i>
+    </div>
+    <!-- End scrollUp  -->
+    <!-- Start Whatsapp -->
+    <a href="https://api.whatsapp.com/send?phone=9710563324504" class="whats_btn" target="_blank"><img width="64px" height="64px" src="~/assets//images/watsapp.png" alt="Whatsapp Logo"></a>
+    <!-- End Whatsapp  -->
+    <!-- The social media icon bar -->
+    <div class="social-icon-bar">
+        <a target="_blank" href="#" class="icon-facebook"><i class="fa fa-facebook" title="facebook"></i></a>
+        <!--<a target ="_blank" href="#" class="icon-twitter"><i class="fa fa-twitter" title="twitter"></i></a>
+        <a target ="_blank" href="#" class="icon-linkedin"><i class="fa fa-linkedin" title="linkedin"></i></a> -->
+        <a target="_blank" href="#" class="icon-instagram"><i class="fa fa-instagram" title="instagram"></i></a>
+    </div>
+
+    <!--Start of Tawk.to Script-->
+
+    <script>
+        var i = 0;
+        var txt = 'We help you with all the tools that upgrade your lifestyle and provide all the building and construction materials cheaply from a single store to provide a glamorous experience.';
+        var speed = 30;
+
+        function typeWriter() {
+          if (i < txt.length) {
+            document.getElementById("demo").innerHTML += txt.charAt(i);
+            i++;
+            setTimeout(typeWriter, speed);
+          }
+        }
+    </script>
+
+
+
+
+    <!-- work -->
+    <!-- Small JS: adjust svg viewBox height to match element computed height for better alignment -->
+    <script>
+        (function(){
+          function resizeSVG(){
+            const svg = document.querySelector('.arrow-svg');
+            const container = document.querySelector('.steps-row');
+            if(!svg || !container) return;
+            const rect = container.getBoundingClientRect();
+            // Set svg viewport height proportionally to container (keeps motion aligned)
+            svg.style.height = rect.height + 'px';
+          }
+          window.addEventListener('load', resizeSVG);
+          window.addEventListener('resize', resizeSVG);
+          resizeSVG();
+        })();
+    </script>
+
+    <!-- work -->
+    <!-- chose us  -->
+
+    <script>
+        // On page load: animate list-items sequentially and pop circles + count-up percent
+        document.addEventListener('DOMContentLoaded', function () {
+          const items = Array.from(document.querySelectorAll('.list-item'));
+          const navDots = Array.from(document.querySelectorAll('.nav-dots .dot'));
+
+          items.forEach((it, idx) => {
+            const delay = parseInt(it.getAttribute('data-delay') || (idx*120));
+            setTimeout(() => {
+              it.classList.add('animate');
+              const circ = it.querySelector('.circle');
+              circ.classList.add('pop');
+
+              // animate percent number count-up
+              const percentEl = it.querySelector('.percent');
+              const target = parseInt(percentEl.getAttribute('data-target') || 0);
+              let current = 0;
+              const duration = 1400;
+              const stepTime = Math.max(12, Math.floor(duration / Math.max(target,1)));
+              const start = Date.now();
+              const tick = () => {
+                const elapsed = Date.now() - start;
+                const progress = Math.min(elapsed / duration, 1);
+                const val = Math.round(target * easeOutCubic(progress));
+                percentEl.textContent = val + '% ' + 'Lorem ipsum dolor';
+                if (progress < 1) requestAnimationFrame(tick);
+                else {
+                  // set final
+                  percentEl.textContent = target + '% Lorem ipsum dolor';
+                }
+              };
+              requestAnimationFrame(tick);
+
+              // update nav dots active
+              navDots.forEach(d => d.classList.remove('active'));
+              navDots[idx].classList.add('active');
+
+            }, delay + idx*200);
+          });
+
+          // ease function
+          function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
+
+          // refresh button — replay animations
+          const action = document.querySelector('.action-btn');
+          action.addEventListener('click', () => {
+            items.forEach(it => {
+              it.classList.remove('animate');
+              const circ = it.querySelector('.circle');
+              circ.classList.remove('pop');
+              // reset percent text
+              const p = it.querySelector('.percent');
+              p.textContent = '0% Lorem ipsum dolor';
+            });
+            // replay
+            setTimeout(()=> {
+              items.forEach((it, idx) => {
+                const delay = parseInt(it.getAttribute('data-delay') || (idx*120));
+                setTimeout(() => {
+                  it.classList.add('animate');
+                  it.querySelector('.circle').classList.add('pop');
+                  // percent count-up
+                  const percentEl = it.querySelector('.percent');
+                  const target = parseInt(percentEl.getAttribute('data-target') || 0);
+                  const duration = 1400;
+                  const start = Date.now();
+                  const tick = () => {
+                    const elapsed = Date.now() - start;
+                    const progress = Math.min(elapsed / duration, 1);
+                    const val = Math.round(target * easeOutCubic(progress));
+                    percentEl.textContent = val + '% Lorem ipsum dolor';
+                    if (progress < 1) requestAnimationFrame(tick);
+                  };
+                  requestAnimationFrame(tick);
+                  // nav
+                  navDots.forEach(d => d.classList.remove('active'));
+                  navDots[idx].classList.add('active');
+                }, delay + idx*200);
+              });
+            }, 220);
+          });
+        });
+    </script>
+
+    <!-- chose us -->
+    <!-- <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/618142bc6885f60a50b9f932/1fjgepd2s';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script> -->
+    <!--End of Tawk.to Script-->
+    <!-- Search Modal Start -->
+    <div class="modal fade search-modal" id="searchModal" tabindex="-1">
+        <button type="button" class="close" data-bs-dismiss="modal">
+            <span class="flaticon-cross"></span>
+        </button>
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="search-block clearfix">
+                    <form>
+                        <div class="form-group">
+                            <input class="form-control" placeholder="Search Here..." type="text">
+                            <button type="submit" value="Search"><i class="flaticon-search"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Search Modal End -->
+    <!-- Linking Swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="~/assets//js/script.js"></script>
+
+
+    <!-- modernizr js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="~/assets//js/modernizr-2.8.3.min.js"></script>
+    <!-- jquery latest version -->
+    <script src="~/assets//js/jquery.min.js"></script>
+    <!-- Bootstrap v4.4.1 js -->
+    <script src="~/assets//js/bootstrap.min.js"></script>
+    <!-- op nav js -->
+    <script src="~/assets//js/jquery.nav.js"></script>
+    <!-- isotope.pkgd.min js -->
+    <script src="~/assets//js/isotope.pkgd.min.js"></script>
+    <!-- owl.carousel js -->
+    <script src="~/assets//js/owl.carousel.min.js"></script>
+    <!-- wow js -->
+    <script src="~/assets//js/wow.min.js"></script>
+    <!-- Skill bar js -->
+    <script src="~/assets//js/skill.bars.jquery.js"></script>
+    <!-- imagesloaded js -->
+    <script src="~/assets//js/imagesloaded.pkgd.min.js"></script>
+    <!-- waypoints.min js -->
+    <script src="~/assets//js/waypoints.min.js"></script>
+    <!-- counterup.min js -->
+    <script src="~/assets//js/jquery.counterup.min.js"></script>
+    <!-- magnific popup js -->
+    <script src="~/assets//js/jquery.magnific-popup.min.js"></script>
+    <!-- Nivo slider js -->
+    <script src="~/assets//inc/custom-slider/js/jquery.nivo.slider.js"></script>
+    <!-- contact form js -->
+    <script src="~/assets//js/contact.form.html"></script>
+    <!-- contact form js -->
+    <script src="~/assets//js/enquiry.form.js"></script>
+    <!-- main js -->
+    <script src="~/assets//js/main.js"></script>
+
+    <script src="~/assets//js/app.js"></script>
+
+
+</body>
+</html>

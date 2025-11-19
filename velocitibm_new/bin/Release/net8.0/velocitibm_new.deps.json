@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "velocitibm_new/1.0.0": {
+        "runtime": {
+          "velocitibm_new.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "velocitibm_new/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

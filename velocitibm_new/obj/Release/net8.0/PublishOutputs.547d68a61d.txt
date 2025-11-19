@@ -1,0 +1,7 @@
+D:\skill_starting\asp_dot_net\velocitibm_new\velocitibm_new\obj\Release\net8.0\PubTmp\Out\velocitibm_new.exe
+D:\skill_starting\asp_dot_net\velocitibm_new\velocitibm_new\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\skill_starting\asp_dot_net\velocitibm_new\velocitibm_new\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\skill_starting\asp_dot_net\velocitibm_new\velocitibm_new\obj\Release\net8.0\PubTmp\Out\velocitibm_new.dll
+D:\skill_starting\asp_dot_net\velocitibm_new\velocitibm_new\obj\Release\net8.0\PubTmp\Out\velocitibm_new.deps.json
+D:\skill_starting\asp_dot_net\velocitibm_new\velocitibm_new\obj\Release\net8.0\PubTmp\Out\velocitibm_new.runtimeconfig.json
+D:\skill_starting\asp_dot_net\velocitibm_new\velocitibm_new\obj\Release\net8.0\PubTmp\Out\velocitibm_new.pdb

@@ -1,0 +1,109 @@
+﻿
+@{
+    ViewData["Title"] = "contactUs";
+}
+
+<div class="rs-contact main-home office-modify1 pt-100 pb-100 md-pt-70 md-pb-70">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="section-heading text-center">
+                    <h2 class="heading-line">Contact Us</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="single_contact_address text-center mb-30">
+                    <div class="contact_address_icon pb-3">
+                        <i class="fa fa-map-marker"></i>
+                    </div>
+                    <div class="contact_address_title">
+                        <h4>Address</h4>
+                    </div>
+                    <div class="contact_address_text">
+                        <p class="for-clr">Al Quoz 2 Al Bari Complex warehouse No E-41</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="single_contact_address text-center mb-30">
+                    <div class="contact_address_icon pb-3">
+                        <i class="fa fa-envelope"></i>
+                    </div>
+                    <div class="contact_address_title">
+                        <h4>Email Address</h4>
+                    </div>
+                    <div class="contact_address_text">
+                        <a class="nav-item py-2" target="_blank" href="mailto:irfan@infoguardtech.com"><p>info@velocitibm.com</p></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="single_contact_address text-center mb-30">
+                    <div class="contact_address_icon pb-3">
+                        <i class="fa fa-phone"></i>
+                    </div>
+                    <div class="contact_address_title">
+                        <h4>Contact Directly</h4>
+                    </div>
+                    <div class="contact_address_text">
+                        <a class="nav-item py-2" target="_blank" href="#"><p>04-2355386</p></a>
+                        <a class="nav-item py-2" target="_blank" href="#"><p>+971 56 3323 4504 </p></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="row margin-0">
+            <div class="col-lg-6 padding-0 office-buliding"></div>
+            <div class="col-lg-6 padding-0">
+                <div class="contact-section contact-style2">
+                    <div class="sec-title mb-60">
+                        <h2 class="title">
+                            Get in touch
+                        </h2>
+                    </div>
+                    <div class="contact-wrap">
+                        <div id="form-messages"></div>
+
+                        <!-- <form action="https://formsubmit.co/samiullahkhanburki09@gmail.com" method="POST" /> -->
+                        <form id="contact-form" method="post" action="https://www.velocitibm.com/mailer">
+                            <fieldset>
+                                <div class="row">
+                                    <input type="hidden" name="subject" value="Contact Request From Laspinas Website">
+
+                                    <div class="col-lg-12 col-md-12 col-sm-12 mb-30">
+                                        <input class="from-control" type="text" id="name" name="name" placeholder="Name" required="">
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6 mb-30">
+                                        <input class="from-control" type="email" id="email" name="email" placeholder="E-Mail" required="">
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6 mb-30">
+                                        <input class="from-control" type="text" id="phone_number" name="phone_number" placeholder="Phone Number" required="">
+                                    </div>
+                                    <!--<div class="col-lg-12 col-md-12 col-sm-12 mb-30">
+                                        <input class="from-control" type="text" id="Website" name="subject" placeholder="Subject" required="">
+                                    </div>-->
+
+                                    <div class="col-lg-12 mb-35">
+                                        <textarea class="from-control" id="message" name="message" placeholder="Your message Here" required=""></textarea>
+                                    </div>
+                                </div>
+                                <div class="btn-part">
+                                    <div class="form-group mb-0">
+                                        <input class="readon submit" type="submit" value="Submit Now">
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Contact Section End -->

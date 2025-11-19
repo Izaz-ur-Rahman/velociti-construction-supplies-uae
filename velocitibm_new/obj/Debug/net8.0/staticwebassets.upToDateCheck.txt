@@ -1,0 +1,326 @@
+wwwroot\assets\css\animate.css
+wwwroot\assets\css\bootstrap.min.css
+wwwroot\assets\css\font-awesome.min.css
+wwwroot\assets\css\magnific-popup.css
+wwwroot\assets\css\off-canvas.css
+wwwroot\assets\css\owl.carousel.css
+wwwroot\assets\css\owl.video.play.html
+wwwroot\assets\css\responsive.css
+wwwroot\assets\css\rs-spacing.css
+wwwroot\assets\css\rsmenu-main.css
+wwwroot\assets\css\style-card-slider.css
+wwwroot\assets\css\style-slder.css
+wwwroot\assets\css\style.css
+wwwroot\assets\fonts\flaticon.css
+wwwroot\assets\fonts\Flaticon.eot
+wwwroot\assets\fonts\Flaticon.svg
+wwwroot\assets\fonts\Flaticon.ttf
+wwwroot\assets\fonts\Flaticon.woff
+wwwroot\assets\fonts\Flaticon.woff2
+wwwroot\assets\fonts\Flaticond41dd41d.eot
+wwwroot\assets\fonts\fontawesome-webfont3e6e3e6e.eot
+wwwroot\assets\fonts\fontawesome-webfont3e6e3e6e.svg
+wwwroot\assets\fonts\fontawesome-webfont3e6e3e6e.ttf
+wwwroot\assets\fonts\fontawesome-webfont3e6e3e6e.woff
+wwwroot\assets\fonts\fontawesome-webfont3e6e3e6e.woff2
+wwwroot\assets\fonts\fontawesome-webfontd41dd41d.eot
+wwwroot\assets\images\AC\AC Contactors.webp
+wwwroot\assets\images\AC\AC Gas.webp
+wwwroot\assets\images\AC\AC-Hero.webp
+wwwroot\assets\images\AC\Capacitors.webp
+wwwroot\assets\images\AC\Charging Hose and valves.webp
+wwwroot\assets\images\AC\Copper coils.webp
+wwwroot\assets\images\AC\Flaring Tool.webp
+wwwroot\assets\images\AC\Thermostats.webp
+wwwroot\assets\images\bg\about-bg.png
+wwwroot\assets\images\bg\about-bg2.jpg
+wwwroot\assets\images\bg\about-bg4.png
+wwwroot\assets\images\bg\blog-bg.jpg
+wwwroot\assets\images\bg\blog-bg3.jpg
+wwwroot\assets\images\bg\choose-bg.jpg
+wwwroot\assets\images\bg\choose-bg3.jpg
+wwwroot\assets\images\bg\con-bg4.jpg
+wwwroot\assets\images\bg\contact-bg-2.html
+wwwroot\assets\images\bg\contact-bg-3.jpg
+wwwroot\assets\images\bg\contact-bg.html
+wwwroot\assets\images\bg\count-bg5.jpg
+wwwroot\assets\images\bg\cta-bg.png
+wwwroot\assets\images\bg\portfolio-bg.png
+wwwroot\assets\images\bg\project-bg5.jpg
+wwwroot\assets\images\bg\project-single-bg.jpg
+wwwroot\assets\images\bg\project-single-bg2.jpg
+wwwroot\assets\images\bg\ser-bg3.jpg
+wwwroot\assets\images\bg\service-bg4.jpg
+wwwroot\assets\images\bg\team-bg.jpg
+wwwroot\assets\images\bg\team-bg3.jpg
+wwwroot\assets\images\bg\testi-bg.png
+wwwroot\assets\images\bg\testi-bg2.jpg
+wwwroot\assets\images\bg\testi-bg3.jpg
+wwwroot\assets\images\bg\testi-bg4.jpg
+wwwroot\assets\images\breadcrumbs\inr_1.jpg
+wwwroot\assets\images\building Materials1.png
+wwwroot\assets\images\choose\call-us.html
+wwwroot\assets\images\CivilPage\Angle-beads.webp
+wwwroot\assets\images\CivilPage\Black-sand.webp
+wwwroot\assets\images\CivilPage\Blocks.webp
+wwwroot\assets\images\CivilPage\Cement.webp
+wwwroot\assets\images\CivilPage\Civil-Hero.webp
+wwwroot\assets\images\CivilPage\Concrete-Spacers.webp
+wwwroot\assets\images\CivilPage\Delivery_1.png
+wwwroot\assets\images\CivilPage\Fibre-Mesh.webp
+wwwroot\assets\images\CivilPage\GI-Expanded-Mesh.webp
+wwwroot\assets\images\CivilPage\Gypsum Powder.webp
+wwwroot\assets\images\CivilPage\Picking.png
+wwwroot\assets\images\CivilPage\Red-sand.webp
+wwwroot\assets\images\CivilPage\Sign-off.png
+wwwroot\assets\images\CivilPage\UPVC-Pipes.webp
+wwwroot\assets\images\CivilPage\Verification.png
+wwwroot\assets\images\CivilPage\White-Cement.webp
+wwwroot\assets\images\CivilPage\White-sand.webp
+wwwroot\assets\images\cleaningmaterial.jpg
+wwwroot\assets\images\Cleaning\All purpose cleaner.webp
+wwwroot\assets\images\Cleaning\Bleach.webp
+wwwroot\assets\images\Cleaning\Brush and wiper.webp
+wwwroot\assets\images\Cleaning\Cleaning-Hero.webp
+wwwroot\assets\images\Cleaning\Floor Cleaner.webp
+wwwroot\assets\images\Cleaning\Garbage bin.webp
+wwwroot\assets\images\Cleaning\Handwash.webp
+wwwroot\assets\images\Cleaning\Mop buckets.webp
+wwwroot\assets\images\Cleaning\Toilet Cleaner.webp
+wwwroot\assets\images\close.png
+wwwroot\assets\images\contact\box-bg2.png
+wwwroot\assets\images\contact\box-bg3.html
+wwwroot\assets\images\contact\con-box.html
+wwwroot\assets\images\contact\con-home3.html
+wwwroot\assets\images\ELECTRIC.png
+wwwroot\assets\images\Electrical\Cables.webp
+wwwroot\assets\images\Electrical\Conduits and fittings.webp
+wwwroot\assets\images\Electrical\Electrical-Hero.webp
+wwwroot\assets\images\Electrical\Exhaust and ceiling fans.webp
+wwwroot\assets\images\Electrical\Flexible conduits.webp
+wwwroot\assets\images\Electrical\Switch gear.webp
+wwwroot\assets\images\Electrical\Switch Sockets.webp
+wwwroot\assets\images\Electrical\Trunking.webp
+wwwroot\assets\images\Electrical\Wires.webp
+wwwroot\assets\images\electronics2.png
+wwwroot\assets\images\for-about.jpg
+wwwroot\assets\images\hardware.jpg
+wwwroot\assets\images\Hardware\Cutters.webp
+wwwroot\assets\images\Hardware\Drill bits.webp
+wwwroot\assets\images\Hardware\Hammers.webp
+wwwroot\assets\images\Hardware\Hardware-Hero.webp
+wwwroot\assets\images\Hardware\Hole saw cutters.webp
+wwwroot\assets\images\Hardware\Measuring tapes.webp
+wwwroot\assets\images\Hardware\Pipe wrenches.webp
+wwwroot\assets\images\Hardware\Spirit level.webp
+wwwroot\assets\images\home\AC Materials-100.jpg
+wwwroot\assets\images\home\Address-BG.png
+wwwroot\assets\images\home\Approval.webp
+wwwroot\assets\images\home\CivilMaterials-100.jpg
+wwwroot\assets\images\home\CivilMaterials.webp
+wwwroot\assets\images\home\Cleaning -100.jpg
+wwwroot\assets\images\home\Delivery.webp
+wwwroot\assets\images\home\Discount-BG.webp
+wwwroot\assets\images\home\Electrical and cooling supplies.webp
+wwwroot\assets\images\home\Electrical materials-100.jpg
+wwwroot\assets\images\home\Fast flexible terms.webp
+wwwroot\assets\images\home\Footer-BG.webp
+wwwroot\assets\images\home\Gypsums-100.jpg
+wwwroot\assets\images\home\Hand tools-100.jpg
+wwwroot\assets\images\home\Hardware-100.jpg
+wwwroot\assets\images\home\Inquiry.webp
+wwwroot\assets\images\home\Paints and surface finishes.webp
+wwwroot\assets\images\home\Paints-100.jpg
+wwwroot\assets\images\home\Permit ready materials and local knowledge.webp
+wwwroot\assets\images\home\Plumbing and sanitary solutions.webp
+wwwroot\assets\images\home\Plumbing-100.jpg
+wwwroot\assets\images\home\Power Tool-100.jpg
+wwwroot\assets\images\home\Practical onsite support.webp
+wwwroot\assets\images\home\Project first inventory.webp
+wwwroot\assets\images\home\Quotation.webp
+wwwroot\assets\images\home\Sanitary-100.jpg
+wwwroot\assets\images\home\Site essentials and safety items.webp
+wwwroot\assets\images\home\Support.webp
+wwwroot\assets\images\home\Tools, fasteners and hardware.webp
+wwwroot\assets\images\home\Waterpumps-100.jpg
+wwwroot\assets\images\home\Why-choose-us.webp
+wwwroot\assets\images\image-slider\building-b.webp
+wwwroot\assets\images\image-slider\building-s.webp
+wwwroot\assets\images\image-slider\elecric-s.webp
+wwwroot\assets\images\image-slider\electric-b.webp
+wwwroot\assets\images\image-slider\img1.jpg
+wwwroot\assets\images\image-slider\img2.jpg
+wwwroot\assets\images\image-slider\img3.jpg
+wwwroot\assets\images\image-slider\img4.jpg
+wwwroot\assets\images\image-slider\main-1.png
+wwwroot\assets\images\image-slider\main-2.png
+wwwroot\assets\images\image-slider\plumbing-b.webp
+wwwroot\assets\images\image-slider\plumbing-s.webp
+wwwroot\assets\images\image-slider\sanitory-b.webp
+wwwroot\assets\images\image-slider\sanitory-s.webp
+wwwroot\assets\images\image-slider\sub-1.png
+wwwroot\assets\images\image-slider\sub-2.png
+wwwroot\assets\images\Loading_icon.gif
+wwwroot\assets\images\logo (1).png
+wwwroot\assets\images\logos\cosmoplast.png
+wwwroot\assets\images\logos\download (1).png
+wwwroot\assets\images\logos\download (2).png
+wwwroot\assets\images\logos\download (4).png
+wwwroot\assets\images\logos\download.jfif
+wwwroot\assets\images\logos\download.png
+wwwroot\assets\images\logos\Grohe.png
+wwwroot\assets\images\logos\logo-kerakoll.png
+wwwroot\assets\images\logos\TTTTT.png
+wwwroot\assets\images\offers\BIG-SALE.png
+wwwroot\assets\images\offers\FLASH-SALE.png
+wwwroot\assets\images\offers\SUPER-SALE.png
+wwwroot\assets\images\Paint\Decorative paints.webp
+wwwroot\assets\images\Paint\Epoxy paints.webp
+wwwroot\assets\images\Paint\Exterior paints.webp
+wwwroot\assets\images\Paint\Fillers.webp
+wwwroot\assets\images\Paint\Interior paints.webp
+wwwroot\assets\images\Paint\Paint-hero.webp
+wwwroot\assets\images\personal1.jpg
+wwwroot\assets\images\plumbing Materials2.png
+wwwroot\assets\images\Plumbing-Page\Brass fittings.webp
+wwwroot\assets\images\Plumbing-Page\Confirmation.png
+wwwroot\assets\images\Plumbing-Page\CP Fittings.webp
+wwwroot\assets\images\Plumbing-Page\GI pipes and fittings.webp
+wwwroot\assets\images\Plumbing-Page\Handover.png
+wwwroot\assets\images\Plumbing-Page\Inspection.png
+wwwroot\assets\images\Plumbing-Page\Pex pipe and fittings.webp
+wwwroot\assets\images\Plumbing-Page\Plumbing-Hero.webp
+wwwroot\assets\images\Plumbing-Page\PPR Pipes and fittings.webp
+wwwroot\assets\images\Plumbing-Page\pvc high pressure pipes and fittings.webp
+wwwroot\assets\images\Plumbing-Page\Scheduling.png
+wwwroot\assets\images\Plumbing-Page\upvc pipes and fittings.webp
+wwwroot\assets\images\PLUMBING.png
+wwwroot\assets\images\powertools.jfif
+wwwroot\assets\images\process\style1\ALL-MATERIALS1.png
+wwwroot\assets\images\process\style1\COST-EFFECTIVE1.png
+wwwroot\assets\images\process\style1\DELIVERY1.png
+wwwroot\assets\images\process\style1\steps.png
+wwwroot\assets\images\PRODUCTS1.png
+wwwroot\assets\images\sanitary ware2.png
+wwwroot\assets\images\Sanitary\Basin mixer.webp
+wwwroot\assets\images\Sanitary\Bath mixer.webp
+wwwroot\assets\images\Sanitary\Faucets.webp
+wwwroot\assets\images\Sanitary\Kitchen sink mixer.webp
+wwwroot\assets\images\Sanitary\Kitchen sink.webp
+wwwroot\assets\images\Sanitary\Sanitary-Hero.webp
+wwwroot\assets\images\Sanitary\Shattaf.webp
+wwwroot\assets\images\Sanitary\Wash basins.webp
+wwwroot\assets\images\services\single\side-img.jpg
+wwwroot\assets\images\testimonial\test-bg.jpg
+wwwroot\assets\images\Untitled design.png
+wwwroot\assets\images\velociti logo trnsprnt.png
+wwwroot\assets\images\VELOCITI-CONTACT-US.png
+wwwroot\assets\images\VELOCITI-REQUEST-A-QUOTE.png
+wwwroot\assets\images\watsapp.png
+wwwroot\assets\images\WERTt.png
+wwwroot\assets\images\WhatsAppButtonGreenSmall.png
+wwwroot\assets\images\YNM Logos\Logo Sample 10.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 11.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 12.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 13.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 14.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 15.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 16.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 17.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 18.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 19.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 20.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 21.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 22.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 5.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 6.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 7.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 8.webp
+wwwroot\assets\images\YNM Logos\Logo Sample 9.webp
+wwwroot\assets\inc\custom-slider\js\jquery.nivo.slider.js
+wwwroot\assets\js\app.js
+wwwroot\assets\js\bootstrap.min.js
+wwwroot\assets\js\contact.form-2.html
+wwwroot\assets\js\contact.form.html
+wwwroot\assets\js\enquiry.form.js
+wwwroot\assets\js\imagesloaded.pkgd.min.js
+wwwroot\assets\js\isotope.pkgd.min.js
+wwwroot\assets\js\jquery.counterup.min.js
+wwwroot\assets\js\jquery.magnific-popup.min.js
+wwwroot\assets\js\jquery.min.js
+wwwroot\assets\js\jquery.nav.js
+wwwroot\assets\js\main.js
+wwwroot\assets\js\modernizr-2.8.3.min.js
+wwwroot\assets\js\owl.carousel.min.js
+wwwroot\assets\js\script.js
+wwwroot\assets\js\skill.bars.jquery.js
+wwwroot\assets\js\waypoints.min.js
+wwwroot\assets\js\wow.min.js
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\uploads\offers\BIG-SALE.png
+wwwroot\uploads\offers\FLASH-SALE.png
+wwwroot\uploads\offers\SUPER-SALE.png
